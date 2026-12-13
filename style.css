@@ -183,7 +183,7 @@ footer p{font-size:14px;color:var(--mut);max-width:300px}
 .hero,.band,.final{isolation:isolate}
 .collage{position:relative;padding-bottom:8%}
 .collage .photo.tall{width:88%;margin-left:auto;max-height:560px}
-.collage .mock{position:absolute;left:0;bottom:0;width:58%;padding:12px}
+.collage .mock{position:absolute;left:0;bottom:0;width:58%;padding:12px;z-index:3}
 .gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px;margin-top:18px}
 
 /* reveal */
